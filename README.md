@@ -1,6 +1,36 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="way-back-home by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech LLC** · [All repositories](https://github.com/CompleteTech-LLC) · [Contributing](https://github.com/CompleteTech-LLC/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
+
+# Way Back Home
+
+<!-- showcase:badges:start -->
+![Language Python](https://img.shields.io/badge/language-Python-1E3A8A)
+![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-64748B)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=08f62fb56356f8530fd2355006c7ab5b8dbf94a5dd84195c8ced3eef799209c9 -->
+**Run hands-on workshop exercises for learning how to build cloud-hosted AI agents.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## About
+
 > **About this copy.** This repository is an unmodified copy of Google's [Way Back Home](https://github.com/google-americas/way-back-home) workshop (snapshot of 20 March 2026), kept here for reference. It is not CompleteTech LLC's work; the content and its Apache-2.0 license belong to its authors. For the current version, use the upstream repository.
 
-# 🚀 Way Back Home
 
 ![Way Back Home](dashboard/frontend/public/prelude.png)
 
@@ -8,37 +38,7 @@
 
 Way Back Home is a hands-on workshop experience that teaches Google Cloud AI technologies through an engaging narrative. Participants crash-land on an alien planet and must use AI to identify themselves, analyze their surroundings, and coordinate rescue efforts.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-waybackhome.dev-blue?style=for-the-badge)](https://waybackhome.dev)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%200-green?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-0/instructions)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%31-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-1/instructions)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%202-green?style=for-the-badge)](x)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%203-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-3/instructions)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%204-green?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-4/instructions)
-[![Codelab](https://img.shields.io/badge/Codelab-Level%205-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-5/instructions)
-## 🎮 The Experience
-
-You're a space explorer whose ship has crashed on an uncharted planet. Your rescue beacon is offline, and you're scattered across the surface with other survivors. To get home, you must:
-
-| Level | Mission | AI Skills Learned |
-|-------|---------|-------------------|
-| **Level 0** | Generate your explorer identity | Multi-turn image generation, Gemini (Nano Banana) |
-| **Level 1** | Pinpoint your crash location | Multi-agent systems, MCP servers, ADK, parallel processing |
-| **Level 2** | Process incoming SOS signals | Event-driven agents, A2A communication *(coming soon)* |
-| **Level 3** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
-| **Level 4** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
-| **Level 5** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
-
-## 🛠️ Technology Stack
-
-| Component | Technologies |
-|-----------|-------------|
-| **Frontend** | Next.js 14, Three.js, React Three Fiber, Tailwind CSS |
-| **Backend** | FastAPI, Firestore, Firebase Storage, Cloud Run |
-| **AI/ML** | Vertex AI, Gemini 2.5 Flash, Veo 3.1 |
-| **Agents** | Google ADK, MCP (Model Context Protocol), Google Cloud MCP servers |
-| **Infrastructure** | Google Cloud Run, Cloud Build, Artifact Registry |
-
-## 🚀 Quick Start
+## Quick Start
 
 ### For Workshop Participants
 
@@ -62,7 +62,32 @@ You're a space explorer whose ship has crashed on an uncharted planet. Your resc
 
 See [Deployment Guide](#-deployment) below for running your own instance.
 
-## 📚 Documentation
+## Notes
+
+### The Experience
+
+You're a space explorer whose ship has crashed on an uncharted planet. Your rescue beacon is offline, and you're scattered across the surface with other survivors. To get home, you must:
+
+| Level | Mission | AI Skills Learned |
+|-------|---------|-------------------|
+| **Level 0** | Generate your explorer identity | Multi-turn image generation, Gemini (Nano Banana) |
+| **Level 1** | Pinpoint your crash location | Multi-agent systems, MCP servers, ADK, parallel processing |
+| **Level 2** | Process incoming SOS signals | Event-driven agents, A2A communication *(coming soon)* |
+| **Level 3** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
+| **Level 4** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
+| **Level 5** | Coordinate group rescue | Agent orchestration, consensus protocols *(coming soon)* |
+
+### Technology Stack
+
+| Component | Technologies |
+|-----------|-------------|
+| **Frontend** | Next.js 14, Three.js, React Three Fiber, Tailwind CSS |
+| **Backend** | FastAPI, Firestore, Firebase Storage, Cloud Run |
+| **AI/ML** | Vertex AI, Gemini 2.5 Flash, Veo 3.1 |
+| **Agents** | Google ADK, MCP (Model Context Protocol), Google Cloud MCP servers |
+| **Infrastructure** | Google Cloud Run, Cloud Build, Artifact Registry |
+
+### Documentation
 
 | Component | Description |
 |-----------|-------------|
@@ -71,9 +96,9 @@ See [Deployment Guide](#-deployment) below for running your own instance.
 | [Backend README](dashboard/backend/README.md) | Mission Control API documentation |
 | [Frontend README](dashboard/frontend/README.md) | 3D map visualization |
 
-## 🏗️ Architecture Overview
+### Architecture Overview
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                           Way Back Home                                  │
 ├─────────────────────────────────────────────────────────────────────────┤
@@ -104,7 +129,9 @@ See [Deployment Guide](#-deployment) below for running your own instance.
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
-## 🌐 Deployment
+### Deployment
+
+<a name="-deployment"></a>
 
 ### Deploy Your Own Instance
 
@@ -144,7 +171,7 @@ export API_BASE_URL="https://api.yourdomain.dev"
 export MAP_BASE_URL="https://yourdomain.dev"
 ```
 
-## 🎓 Workshop Hosting Guide
+### Workshop Hosting Guide
 
 ### Before the Workshop
 
@@ -175,7 +202,7 @@ export MAP_BASE_URL="https://yourdomain.dev"
 | Cloud Run (idle) | ~$0/month (scales to zero) |
 | Firestore (500 participants) | < $1/month |
 
-## 🤝 Contributing
+### Contributing
 
 Contributions are welcome! Please read our contributing guidelines before submitting PRs.
 
@@ -194,11 +221,7 @@ npm install
 npm run dev
 ```
 
-## 📄 License
-
-Apache 2.0 - See [LICENSE](LICENSE) for details.
-
-## 🙏 Acknowledgments
+### Acknowledgments
 
 - Built with [Google ADK](https://github.com/google/adk-python) (Agent Development Kit)
 - Powered by [Vertex AI](https://cloud.google.com/vertex-ai) and [Gemini](https://deepmind.google/technologies/gemini/)
@@ -206,4 +229,26 @@ Apache 2.0 - See [LICENSE](LICENSE) for details.
 
 ---
 
-**Ready to find your way back home?** Start with [Level 0](level_0/README.md) 🚀
+**Ready to find your way back home?** Start with [Level 0](level_0/README.md)
+
+## License
+
+Apache 2.0 - See [LICENSE](LICENSE) for details.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

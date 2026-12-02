@@ -1,0 +1,82 @@
+{
+ "outputs": {
+  "README.md": {
+   "bytes": 11703,
+   "fingerprint": "2731c3a17d2cb70cf8a6ea1dc25fda013725c056a64446c3f66ad7b9cf7bae80",
+   "repository_id": 1201194238,
+   "sha256": "eadb2edbfb51ceeb4f39586dc7aefdc14cf004799cbb477cc27a133f6f007cae",
+   "staged_description": {
+    "live_description_sha256": "b85ed4ff1b22a0ac987513a8be95412a822de55b8da84e5aea195421f1da5002",
+    "sha256": "82ffafdb8c3aa0e25477760904c9137f5ca204f46e4fa2ccf67affb65345db51",
+    "text": "Run hands-on workshop exercises for learning how to build cloud-hosted AI agents."
+   },
+   "tagline_sha256": "bcc60982d287b0da1d37b8b7161dd49d28390a4149743b266b981dfc3e6d4586"
+  },
+  "banner.png": {
+   "bytes": 46697,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      96.1,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Python"
+    },
+    {
+     "box": [
+      628.1,
+      243.0,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Docker"
+    },
+    {
+     "box": [
+      736.2,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    }
+   ],
+   "fingerprint": "ea81a1ac0f246bffc4ffd383df4fc5818387a6643fc689ed1ecc19cad16c5880",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1201194238,
+   "scale": 1,
+   "sha256": "b4dc27bbe33861ee25e7500c914290c0210cc290402de908f58fd1c2fcb9cac7",
+   "staged_description": {
+    "live_description_sha256": "b85ed4ff1b22a0ac987513a8be95412a822de55b8da84e5aea195421f1da5002",
+    "sha256": "82ffafdb8c3aa0e25477760904c9137f5ca204f46e4fa2ccf67affb65345db51",
+    "text": "Run hands-on workshop exercises for learning how to build cloud-hosted AI agents."
+   }
+  },
+  "card.svg": {
+   "bytes": 20687,
+   "fingerprint": "ea81a1ac0f246bffc4ffd383df4fc5818387a6643fc689ed1ecc19cad16c5880",
+   "repository_id": 1201194238,
+   "sha256": "579dedc90d3c287e18758fce20ed999b325b10766e08dc319660fa3092e1f1ba",
+   "staged_description": {
+    "live_description_sha256": "b85ed4ff1b22a0ac987513a8be95412a822de55b8da84e5aea195421f1da5002",
+    "sha256": "82ffafdb8c3aa0e25477760904c9137f5ca204f46e4fa2ccf67affb65345db51",
+    "text": "Run hands-on workshop exercises for learning how to build cloud-hosted AI agents."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
