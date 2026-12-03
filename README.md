@@ -27,6 +27,14 @@
 
 ---
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-waybackhome.dev-blue?style=for-the-badge)](https://waybackhome.dev)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%200-green?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-0/instructions)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%31-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-1/instructions)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%202-green?style=for-the-badge)](https://codelabs.developers.google.com/codelabs/survivor-network/instructions)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%203-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-3/instructions)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%204-green?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-4/instructions)
+[![Codelab](https://img.shields.io/badge/Codelab-Level%205-orange?style=for-the-badge)](https://codelabs.developers.google.com/way-back-home-level-5/instructions)
+
 ## About
 
 > **About this copy.** This repository is an unmodified copy of Google's [Way Back Home](https://github.com/google-americas/way-back-home) workshop (snapshot of 20 March 2026), kept here for reference. It is not CompleteTech LLC's work; the content and its Apache-2.0 license belong to its authors. For the current version, use the upstream repository.
